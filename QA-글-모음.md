@@ -14,3 +14,5 @@
 
 ### (2017.02.13) [[번역] 그래서, 소프트웨어 테스팅이란 과연 뭘까?](http://angel927.tistory.com/146)
 - TODO 요약 
+
+### (2016.10.12) [Software QA가 하는 일?](https://www.popit.kr/software-qa%EA%B0%80-%ED%95%98%EB%8A%94-%EC%9D%BC/)
