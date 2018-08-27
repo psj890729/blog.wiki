@@ -1,3 +1,6 @@
+### 참고
+https://about.gitlab.com/installation/#centos-7
+
 ### 서버 세팅
 ```
 sudo yum install -y curl policycoreutils-python openssh-server
