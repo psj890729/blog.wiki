@@ -41,3 +41,25 @@ gitlab-ctl reconfigure
 
 https://stackoverflow.com/questions/33254100/502-whoops-gitlab-is-taking-too-much-time-to-respond
 
+
+### scp 파일 전송
+```
+# 로컬 -> 원격
+# scp [옵션] [원본 경로 및 파일] [계정명]@[원격지IP주소]:[전송할 경로]
+scp -i pemfile 전송할file root@host:/etc/...
+```
+
+### runner server 접속
+```
+ssh -i pemfile 192....
+```
+
+### 세팅
+```
+curl -L https://packages.gitlab.com/install/repositories/runner/gitlab-runner/script.rpm.sh | sudo bash
+sudo yum -y install gitlab-runner
+gitlab-runner register
+# url, token, ... 입력
+
+```
+
