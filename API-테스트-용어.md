@@ -1,0 +1,1 @@
+https://www.blazemeter.com/blog/api-performance-testing-scenarios-and-vocabulary
