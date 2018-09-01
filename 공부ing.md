@@ -63,3 +63,7 @@ gitlab-runner register
 
 ```
 
+
+### gitlab ci 확인
+gitlab runner를 등록한 project나 group ci/cd 환경설정에서 러너가 등록되었는지 확인한다.
+
