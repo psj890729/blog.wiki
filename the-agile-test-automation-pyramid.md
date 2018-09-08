@@ -1,0 +1,1 @@
+http://www.velocitypartners.net/blog/2014/01/28/agile-testing-the-agile-test-automation-pyramid/
