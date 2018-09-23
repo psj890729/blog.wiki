@@ -40,6 +40,13 @@ $ docker exec [OPTIONS] CONTAINER COMMAND [ARG...]
 # pull -> stop -> rm -> run
 ```
 
+
+### docker run
+```
+docker run -i -t --name "test" --add-host=hostname:0.0.0.0 centos:7 /bin/bash
+```
+
+
 ### image 만들기 
 
 ...
