@@ -44,6 +44,10 @@ $ docker exec [OPTIONS] CONTAINER COMMAND [ARG...]
 ### docker run
 ```
 docker run -i -t --name "test" --add-host=hostname:0.0.0.0 centos:7 /bin/bash
+# -i 컨테이너 표준 입력 열기
+# -t tty(단말 디바이스)를 사용
+# --name 컨테이너 이름
+# -d 백그라운드 실행
 ```
 
 
