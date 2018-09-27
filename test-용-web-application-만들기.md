@@ -12,7 +12,3 @@
 
 ## 서버 세팅/배포
 - instance 생성
-- docker 세팅
-- docker image 가져오기
-- docker run
-
