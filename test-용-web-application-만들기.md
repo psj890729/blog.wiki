@@ -4,6 +4,10 @@
 - 클라우드 서버
 - docker 사용 해보기
 
+### 기능
+- todo
+
+
 ### 빌드
 - git repo 생성
 - 소스 만들기(spring guide 참고 https://spring.io/guides/gs/spring-boot-docker/)
