@@ -70,4 +70,6 @@
 ## TIP
 [Slack에서 Github 알림 받기](https://github.com/psj890729/wiki/wiki/Slack%EC%97%90%EC%84%9C-Github-%EC%95%8C%EB%A6%BC-%EB%B0%9B%EA%B8%B0)
 
+[ssh 접속 충돌](https://github.com/psj890729/wiki/wiki/ssh 접속 충돌)
+
 
