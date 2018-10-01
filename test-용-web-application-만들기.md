@@ -14,7 +14,7 @@
 - docker image 만들기
 - docker hub에 올리기
 
-## 서버 세팅/배포
+### 서버 세팅/배포
 - instance 생성
 - docker 세팅 (https://docs.docker.com/install/linux/docker-ce/centos/#install-docker-ce-1)
 - docker run
