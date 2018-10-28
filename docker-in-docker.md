@@ -9,3 +9,6 @@ cd dind
 docker build --tag dind .
 docker run -t -i --privileged dind
 ```
+
+
+- gitlab runner config 변경 https://docs.gitlab.com/runner/configuration/advanced-configuration.html
