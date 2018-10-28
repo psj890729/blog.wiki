@@ -73,3 +73,5 @@
 [ssh 접속 충돌](https://github.com/psj890729/wiki/wiki/ssh-%EC%A0%91%EC%86%8D-%EC%B6%A9%EB%8F%8C)
 
 
+## 기타
+[kubernates](https://github.com/psj890729/wiki/wiki/kubernates)
