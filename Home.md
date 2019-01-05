@@ -13,6 +13,8 @@
 
 
 ## 소프트웨어 테스트
+[2019 software testing trends](https://github.com/psj890729/wiki/wiki/2019-software-testing-trends)
+
 [API테스트](https://github.com/psj890729/wiki/wiki/API-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
 [API테스트 용어](https://github.com/psj890729/wiki/wiki/API-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9A%A9%EC%96%B4)
