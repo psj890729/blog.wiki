@@ -13,7 +13,7 @@
 - Job을 실행하고, 실행 결과를 Gitlab Project에 전달하는 역할
 
 ### Pipeline/Job
-- pileline : ci/cd 프로세스를 표현해주는 건데 gitlab에서 이쁘게 보여주도록 기능으로 제공함
+- pipeline : ci/cd 프로세스를 표현해주는 건데 gitlab에서 이쁘게 보여주도록 기능으로 제공함
   - (yml파일에 작성한 프로세스를 파이프라인 형태로 보여 줌)
 - job : pipeline 내의 1개의 실행 프로세스 (동그라미 1개가 job 1개 라고 생각하면 됨) 
   - 빌드 job, 테스트 job 등..
