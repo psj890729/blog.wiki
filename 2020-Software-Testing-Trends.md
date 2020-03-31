@@ -1,0 +1,8 @@
+- big data test
+- test automation
+- devops
+- agile
+- performance testing
+- ml, ai
+- lot testing
+- security testing
